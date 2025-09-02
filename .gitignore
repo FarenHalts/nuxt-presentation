@@ -1,0 +1,45 @@
+# Node
+node_modules/
+
+# Build output
+.nuxt/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Env
+.env
+.env.*
+
+# Others
+*.local
+*.lock
+
+# Static/Generated
+/.output/
+
+# Misc
+*.log
+
+# Nuxt
+/.nuxt/
+
+# Coverage
+coverage/
+
+# Optional
+*.swp
+*.swo
+
+# Mac
+__MACOSX/

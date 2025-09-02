@@ -1,0 +1,13 @@
+{
+  "name": "nuxt-pdi-presentation",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "devDependencies": {
+    "nuxt": "^4.0.3"
+  }
+}
